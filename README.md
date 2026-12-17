@@ -84,7 +84,7 @@ Currently focused on improving problem-solving skills and building real-world pr
 
 ## GitHub Stats
 
-![GitHub Stats](https://ghstats.dev)
+![GitHub Stats](https://ghstats.dev/api/card?username=datirkiran)
 
 ---
 
