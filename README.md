@@ -84,11 +84,7 @@ Currently focused on improving problem-solving skills and building real-world pr
 
 ## GitHub Stats
 
-<p align="center">
-  ![GitHub Stats](https://ghstats.dev)
-
-</p>
-
+![GitHub Stats](https://ghstats.dev)
 
 ---
 
