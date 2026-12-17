@@ -85,7 +85,8 @@ Currently focused on improving problem-solving skills and building real-world pr
 ## GitHub Stats
 
 <p align="center">
-  <img src="https://github.com/datirkiran" width="48%" />
+  ![GitHub Stats](https://ghstats.dev)
+
 </p>
 
 
