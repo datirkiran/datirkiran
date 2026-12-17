@@ -86,7 +86,6 @@ Currently focused on improving problem-solving skills and building real-world pr
 
 <p align="center">
   <img src="https://github.com/datirkiran" width="48%" />
-  <img src="https://vercel.app" width="48%" />
 </p>
 
 
