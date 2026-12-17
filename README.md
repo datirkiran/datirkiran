@@ -84,7 +84,11 @@ Currently focused on improving problem-solving skills and building real-world pr
 
 ## GitHub Stats
 
-You can later add GitHub stats cards here.
+<p align="center">
+  <img src="https://github.com/datirkiran" width="48%" />
+  <img src="https://vercel.app" width="48%" />
+</p>
+
 
 ---
 
