@@ -35,8 +35,8 @@
 ### 🛠️ Languages and Tools
 
 <p align="left">
-  <img src="https://shields.io" alt="C" />
-  <img src="https://shields.io" alt="C++" />
+  <img src="https://shields.com" alt="C" />
+  <img src="https://shields.dev" alt="C++" />
   <img src="https://shields.io" alt="Java" />
   <img src="https://shields.io" alt="Spring Boot" />
   <img src="https://shields.io" alt="JavaScript" />
