@@ -1,98 +1,102 @@
-# Hi there 👋, I'm Kiran Datir
+<h1 align="center">Hi there 👋, I'm Kiran Datir</h1>
+<h3 align="center">Software Developer | Java Development & Problem Solver</h3>
 
-## About Me
-
-I am a Software Developer passionate about:
-
-* C Programming
-* C++
-* Java
-* JavaScript
-* Data Structures & Algorithms
-* Linux
-* Git & GitHub
-
-Currently focused on improving problem-solving skills and building real-world projects.
+<p align="center">
+  <img src="https://komarev.com" alt="Profile views" />
+</p>
 
 ---
 
-## Tech Stack
+### 👨‍💻 About Me
 
-### Languages
-
-* C
-* C++
-* Java
-* JavaScript
-* SQL
-
-### Tools
-
-* Git
-* GitHub
-* Linux
-* VS Code
-* IntelliJ IDEA
+- 🌱 Currently learning **Spring Boot, Data Structures & Algorithms, and System Design**
+- 💻 Passionate about **C, C++, Java, JavaScript, Linux, and Git & GitHub**
+- 🚀 Focused on improving problem-solving skills and building real-world projects
+- 📫 Reach me at **datirkiran0@gmail.com**
 
 ---
 
-## Featured Repositories
+### 🌐 Connect With Me
 
-### C Programming
-
-| Repository        | Description                   |
-| ----------------- | ----------------------------- |
-| C-Programming     | Logic Building and C programs |
-| Data-Structures-C | Linked List, Stack, Queue     |
-| File-Handling-C   | File handling concepts        |
-
-### C++
-
-| Repository      | Description          |
-| --------------- | -------------------- |
-| CPP-Programming | OOP concepts and STL |
-| CPP-Projects    | Practice projects    |
-
-### Java
-
-| Repository    | Description       |
-| ------------- | ----------------- |
-| Core-Java     | Java fundamentals |
-| Java-Projects | Mini projects     |
-
-### Competitive Programming
-
-| Platform   | Link                  |
-| ---------- | --------------------- |
-| LeetCode   | Add your profile link |
-| HackerRank | Add your profile link |
-| CodeChef   | Add your profile link |
+<p align="left">
+  <a href="https://linkedin.com" target="blank">
+    <img align="center" src="https://shields.io" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/datirkiran" target="blank">
+    <img align="center" src="https://shields.io" alt="GitHub" />
+  </a>
+  <a href="mailto:datirkiran0@gmail.com" target="blank">
+    <img align="center" src="https://shields.io" alt="Email" />
+  </a>
+</p>
 
 ---
 
-## Learning Roadmap
+### 🛠️ Languages and Tools
 
-* ✅ C Programming
-* ✅ C++
-* ✅ Java
-* 🔄 Spring Boot
-* 🔄 Data Structures
-* ⏳ System Design
-
+<p align="left">
+  <img src="https://shields.io" alt="C" />
+  <img src="https://shields.io" alt="C++" />
+  <img src="https://shields.io" alt="Java" />
+  <img src="https://shields.io" alt="Spring Boot" />
+  <img src="https://shields.io" alt="JavaScript" />
+  <img src="https://shields.io" alt="SQL" />
+  <img src="https://shields.io" alt="Linux" />
+  <img src="https://shields.io" alt="Git" />
+  <img src="https://shields.io" alt="GitHub" />
+  <img src="https://shields.io" alt="VS Code" />
+  <img src="https://shields.io" alt="IntelliJ IDEA" />
+</p>
 
 ---
 
-## GitHub Stats
+### 📂 Featured Repositories
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=datirkiran&hide_border=true&timezone=Asia%2FKolkata)](https://git.io/streak-stats)
+#### C Programming
 
+| Repository | Description |
+| :--- | :--- |
+| [C-Programming](https://github.com) | Logic Building and C programs |
+| [Data-Structures-C](https://github.com) | Linked List, Stack, Queue |
+| [File-Handling-C](https://github.com) | File handling concepts |
+
+#### C++ & Java
+
+| Repository | Description |
+| :--- | :--- |
+| [CPP-Programming](https://github.com) | OOP concepts and STL |
+| [CPP-Projects](https://github.com) | Practice projects |
+| [Core-Java](https://github.com) | Java fundamentals |
+| [Java-Projects](https://github.com) | Mini projects |
+
+#### Competitive Programming
+
+| Platform | Link |
+| :--- | :--- |
+| **LeetCode** | Add your profile link |
+| **HackerRank** | Add your profile link |
+| **CodeChef** | Add your profile link |
 
 ---
 
-## Connect With Me
+### 🗺️ Learning Roadmap
 
-* LinkedIn - https://www.linkedin.com/in/kiran-datir
-* GitHub - https://github.com/datirkiran
-* Email - datirkiran0@gmail.com
+- ✅ C Programming
+- ✅ C++
+- ✅ Java
+- 🔄 Spring Boot
+- 🔄 Data Structures
+- ⏳ System Design
 
+---
 
+### 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://demolab.com" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://shion.dev" alt="GitHub Stats" />
+  <img src="https://shion.dev" alt="Top Languages" />
+</p>
