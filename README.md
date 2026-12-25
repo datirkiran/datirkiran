@@ -20,7 +20,7 @@
 
 <p align="left">
   <a href="https://linkedin.com" target="blank">
-    <img align="center" src="[https://shields.io](https://www.linkedin.com/in/kiran-datir-5a1b29331/)" alt="LinkedIn" />
+    <img align="center" src="[https://shields.io//www.linkedin.com/in/kiran-datir-5a1b29331/]" alt="LinkedIn" />
   </a>
   <a href="https://github.com/datirkiran" target="blank">
     <img align="center" src="https://shields.io" alt="GitHub" />
