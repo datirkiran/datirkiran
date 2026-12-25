@@ -84,7 +84,7 @@ Currently focused on improving problem-solving skills and building real-world pr
 
 ## GitHub Stats
 
-[![GitHub Streak](https://streak-stats.github.com?user=datirkiran&type=svg)](https://git.io/streak-stats)
+[![GitHub Streak](https://streak-stats.demolab.com?user=datirkiran&hide_border=true&timezone=Asia%2FKolkata)](https://git.io/streak-stats)
 
 
 ---
