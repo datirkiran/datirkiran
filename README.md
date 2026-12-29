@@ -2,7 +2,7 @@
 <h3 align="center">Software Developer | Java Development & Problem Solver</h3>
 
 <p align="center">
-  <img src="https://komarev.com" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=datirkiran" alt="Profile views" />
 </p>
 
 ---
