@@ -19,11 +19,11 @@
 ### 🌐 Connect With Me
 
 <p align="left">
-  <a href="https://linkedin.com" target="blank">
-    <img align="center" src="[https://shields.io//www.linkedin.com/in/kiran-datir-5a1b29331/]" alt="LinkedIn" />
+  <a href="https://www.linkedin.com/in/kiran-datir-5a1b29331/" target="blank">
+    <img align="center" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://github.com/datirkiran" target="blank">
-    <img align="center" src="https://shields.io" alt="GitHub" />
+    <img align="center" src="https://img.shields.io" alt="GitHub" />
   </a>
   <a href="mailto:datirkiran0@gmail.com" target="blank">
     <img align="center" src="https://shields.io" alt="Email" />
