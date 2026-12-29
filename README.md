@@ -32,26 +32,23 @@
 
 ---
 
-### 🛠️ Languages and Tools
+### 🛠️ Technical Stack & Core Competencies
 
-#### Languages & Frameworks
+#### Languages & Backend
 <p align="left">
-  <img src="https://img.shields.com" alt="C" />
-  <img src="https://img.shields.dev" alt="C++" />
-  <img src="https://img.shields.io" alt="Java" />
-   <img src="https://shields.io" alt="JavaScript" />
-  <img src="https://shields.io" alt="Spring Boot" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,js" alt="Languages and Backend" />
 </p>
 
 #### Databases, OS & Developer Tools
 <p align="left">
-  <img src="https://shields.io" alt="SQL" />
-  <img src="https://shields.io" alt="Linux" />
-  <img src="https://shields.io" alt="Git" />
-  <img src="https://shields.io" alt="GitHub" />
-  <img src="https://shields.io" alt="VS Code" />
-  <img src="https://shields.io" alt="IntelliJ IDEA" />
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb,linux,github,vscode,idea,postman" alt="Databases, OS and Developer Tools" />
 </p>
+
+#### Architecture & Core Concepts
+- **Backend & APIs:** Spring Boot • Hibernate (JPA) • REST APIs • Microservices • Apache Tomcat
+- **Computer Science Fundamentals:** Data Structures & Algorithms • Object-Oriented Programming (OOP) • OS Internals • System Programming • Computer Networks
+
+---
 
 ---
 
