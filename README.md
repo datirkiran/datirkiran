@@ -11,7 +11,7 @@
 
 - 🌱 Currently learning **Spring Boot, Data Structures & Algorithms, and System Design**
 - 💻 Passionate about **C, C++, Java, JavaScript, Linux, and Git & GitHub**
-- 🚀 Focused on improving problem-solving skills and building real-world projects
+- 🚀 Focused on improving problem-solving skills and logic building 
 - 📫 Reach me at **datirkiran0@gmail.com**
 
 ---
@@ -34,18 +34,23 @@
 
 ### 🛠️ Languages and Tools
 
+#### Languages & Frameworks
 <p align="left">
-  <img src="https://shields.com" alt="C" /><br>
-  <img src="https://shields.dev" alt="C++" /><br>
-  <img src="https://shields.io" alt="Java" /><br>
-  <img src="https://shields.io" alt="Spring Boot" /><br>
-  <img src="https://shields.io" alt="JavaScript" /><br>
-  <img src="https://shields.io" alt="SQL" /><br>
-  <img src="https://shields.io" alt="Linux" /><br>
-  <img src="https://shields.io" alt="Git" /><br>
-  <img src="https://shields.io" alt="GitHub" /><br>
-  <img src="https://shields.io" alt="VS Code" /><br>
-  <img src="https://shields.io" alt="IntelliJ IDEA" /><br>
+  <img src="https://img.shields.com" alt="C" />
+  <img src="https://img.shields.dev" alt="C++" />
+  <img src="https://img.shields.io" alt="Java" />
+   <img src="https://shields.io" alt="JavaScript" />
+  <img src="https://shields.io" alt="Spring Boot" />
+</p>
+
+#### Databases, OS & Developer Tools
+<p align="left">
+  <img src="https://shields.io" alt="SQL" />
+  <img src="https://shields.io" alt="Linux" />
+  <img src="https://shields.io" alt="Git" />
+  <img src="https://shields.io" alt="GitHub" />
+  <img src="https://shields.io" alt="VS Code" />
+  <img src="https://shields.io" alt="IntelliJ IDEA" />
 </p>
 
 ---
