@@ -35,17 +35,17 @@
 ### 🛠️ Languages and Tools
 
 <p align="left">
-  <img src="https://shields.com" alt="C" />
-  <img src="https://shields.dev" alt="C++" />
-  <img src="https://shields.io" alt="Java" />
-  <img src="https://shields.io" alt="Spring Boot" />
-  <img src="https://shields.io" alt="JavaScript" />
-  <img src="https://shields.io" alt="SQL" />
-  <img src="https://shields.io" alt="Linux" />
-  <img src="https://shields.io" alt="Git" />
-  <img src="https://shields.io" alt="GitHub" />
-  <img src="https://shields.io" alt="VS Code" />
-  <img src="https://shields.io" alt="IntelliJ IDEA" />
+  <img src="https://shields.com" alt="C" /><br>
+  <img src="https://shields.dev" alt="C++" /><br>
+  <img src="https://shields.io" alt="Java" /><br>
+  <img src="https://shields.io" alt="Spring Boot" /><br>
+  <img src="https://shields.io" alt="JavaScript" /><br>
+  <img src="https://shields.io" alt="SQL" /><br>
+  <img src="https://shields.io" alt="Linux" /><br>
+  <img src="https://shields.io" alt="Git" /><br>
+  <img src="https://shields.io" alt="GitHub" /><br>
+  <img src="https://shields.io" alt="VS Code" /><br>
+  <img src="https://shields.io" alt="IntelliJ IDEA" /><br>
 </p>
 
 ---
