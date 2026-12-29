@@ -73,7 +73,7 @@
 
 | Platform | Link |
 | :--- | :--- |
-| **LeetCode** | Add your profile link |
+| **LeetCode** | https://leetcode.com/u/Datir_Kiran/|
 | **HackerRank** | Add your profile link |
 | **CodeChef** | Add your profile link |
 
