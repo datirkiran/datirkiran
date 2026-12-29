@@ -97,10 +97,10 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://demolab.com" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=datirkiran&theme=tokyonight&hide_border=false&border_color=30363d" alt="GitHub Streak" />
 </p>
 
 <p align="center">
-  <img src="https://shion.dev" alt="GitHub Stats" />
-  <img src="https://shion.dev" alt="Top Languages" />
+  <img src="https://github-readme-stats.shion.dev/api?username=datirkiran&show_icons=true&theme=tokyonight&hide_border=false&border_color=30363d" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=datirkiran&layout=compact&theme=tokyonight&hide_border=false&border_color=30363d" alt="Top Languages" />
 </p>
