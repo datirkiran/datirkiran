@@ -9,6 +9,8 @@
 
 ### 👨‍💻 About Me
 
+**Software Developer & Java Backend Engineer** with a strong foundation in programming, Data Structures & Algorithms, and System Design. Experienced in building **Spring Boot** applications, **REST APIs**, **Linux system programs**, and **database-driven solutions** across academic and industry-oriented projects. Actively seeking opportunities to build scalable software while continuously sharpening my engineering skills.
+
 - 🌱 Currently learning **Spring Boot, Data Structures & Algorithms, and System Design**
 - 💻 Passionate about **C, C++, Java, JavaScript, Linux, and Git & GitHub**
 - 🚀 Focused on improving problem-solving skills and logic building 
