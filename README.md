@@ -1,5 +1,5 @@
 <h1 align="center">Hi there 👋, I'm Kiran Datir</h1>
-<h3 align="center">Software Developer | Java Development & Problem Solver</h3>
+<h3 align="center">Software Developer | Java Developer & Problem Solver</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=datirkiran" alt="Profile views" />
@@ -81,13 +81,13 @@
 | **HackerRank** | Add your profile link |
 | **CodeChef** | Add your profile link |
 
----
 
 ### 🗺️ Learning Roadmap
 
 - ✅ C Programming
 - ✅ C++
 - ✅ Java
+---
 - 🔄 Spring Boot
 - 🔄 Data Structures
 - ⏳ System Design
