@@ -78,8 +78,6 @@
 | Platform | Link |
 | :--- | :--- |
 | **LeetCode** | https://leetcode.com/u/Datir_Kiran/|
-| **HackerRank** | Add your profile link |
-| **CodeChef** | Add your profile link |
 
 
 ### 🗺️ Learning Roadmap
