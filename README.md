@@ -80,17 +80,26 @@
 | **LeetCode** | https://leetcode.com/u/Datir_Kiran/|
 
 
-### 🗺️ Learning Roadmap
+### 🗺️ My Software Engineering Learning Roadmap
 
-- ✅ C Programming
-- ✅ C++
-- ✅ Java
----
-- 🔄 Spring Boot
-- 🔄 Data Structures
-- ⏳ System Design
+Learning how software works from the ground up: computer architecture and memory in C/C++, then Java backends, networking and databases.
 
----
+```mermaid
+flowchart TD
+    CA[Computer Architecture] --> C["✅ C"]
+    C --> CPP["✅ C++"]
+    C --> OS[OS Essentials]
+    OS --> SP[System Programming]
+    CPP --> DSA["🔄 Data Structures & Algorithms"]
+    CPP --> J["✅ Java"]
+    J --> NET[Networking & REST APIs]
+    J --> DB[SQL & JDBC]
+    NET --> SB["🔄 Spring Boot"]
+    DB --> SB
+    SB --> SD["⏳ System Design"]
+```
+
+✅ Done · 🔄 Learning · ⏳ Next
 
 ### 📊 GitHub Stats
 
