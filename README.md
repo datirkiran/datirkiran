@@ -80,39 +80,44 @@
 | **LeetCode** | https://leetcode.com/u/Datir_Kiran/|
 
 
-### 🏗️ Engineering Architecture & Core Concepts
+### 🗺️ Engineering Roadmap
+
+A bottom-up learning path focused on how software works under the hood—combining algorithmic problem solving, memory management, and enterprise backend development.
+
+### 🏗️ Engineering Architecture Flow
+
+A bottom-up learning path designed to build a strong foundation from hardware and operating systems down to scalable enterprise applications. Rather than jumping straight into high-level frameworks, this roadmap focuses on how software executes under the hood—combining algorithmic logic, manual memory management, custom data structures, and backend infrastructure.
 
 ```mermaid
-flowchart TB
-    subgraph L4["🌐 Layer 4: Data & Networking"]
+flowchart TD
+    subgraph L1["Layer 1: Hardware & OS Core"]
         direction LR
-        M12["Networking Concepts"] <--> M13["Database Programming (SQL)"]
+        A[Computer Architecture] --> B[Fundamentals] --> C[OS Essentials]
     end
-
-    subgraph L3["☕ Layer 3: Enterprise Application Layer"]
+    subgraph L2["Layer 2: Systems & Logic"]
         direction LR
-        M9["Industrial Programming"] --> M10["Core Java (Java 15)"] --> M11["Advanced Java"]
+        D[Logic & Bitwise] --> E["C & C++ (Memory)"] --> F[Data Structures & Systems]
     end
-
-    subgraph L2["⚙️ Layer 2: Systems & Native Execution"]
+    subgraph L3["Layer 3: Application"]
         direction LR
-        M45["C & Advanced C"] --> M67["C++17 & Advanced C++"] --> M8["System Programming"]
+        G[Java & Collections] --> H[OOP & Generics] --> I[Spring Boot]
     end
-
-    subgraph L1["🖥️ Layer 1: Hardware & OS Foundation"]
+    subgraph L4["Layer 4: Data & Networking"]
         direction LR
-        M1["Computer Architecture"] --> M2["Computer Fundamentals"] --> M3["OS Essentials"]
+        J[Networking] <--> K[SQL Databases]
     end
-
-    L1 ==>|"Kernel & System Interface"| L2
-    L2 ==>|"JVM & Native Calls"| L3
-    L3 ==>|"Sockets, APIs & JDBC"| L4
-
-    style L1 fill:#161b22,stroke:#58a6ff,stroke-width:2px,color:#c9d1d9
-    style L2 fill:#161b22,stroke:#3fb950,stroke-width:2px,color:#c9d1d9
-    style L3 fill:#161b22,stroke:#d29922,stroke-width:2px,color:#c9d1d9
-    style L4 fill:#161b22,stroke:#a371f7,stroke-width:2px,color:#c9d1d9
+    L1 -->|Kernel & system interface| L2
+    L2 -->|JVM & native calls| L3
+    L3 -->|APIs, sockets, JDBC| L4
 ```
+
+#### 🔍 Layer Breakdown
+* **Hardware & OS Core:** Understanding CPU execution, memory hierarchy, binary systems, and how the operating system manages processes and resources.
+* **Systems & Logic:** Mastering algorithmic thinking, bitwise manipulation, pointers, dynamic memory in C/C++, system calls, and building data structures from scratch.
+* **Application Layer:** Applying object-oriented design, generic programming, collections, and industrial coding standards to build scalable Java applications.
+* **Data & Networking:** Connecting applications over networks using sockets and protocols while persisting structured data with SQL.
+
+
 
 
 ### 📊 GitHub Stats
