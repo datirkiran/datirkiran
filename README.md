@@ -80,26 +80,40 @@
 | **LeetCode** | https://leetcode.com/u/Datir_Kiran/|
 
 
-### 🗺️ My Software Engineering Learning Roadmap
-
-Learning how software works from the ground up: computer architecture and memory in C/C++, then Java backends, networking and databases.
+### 🏗️ Engineering Architecture & Core Concepts
 
 ```mermaid
-flowchart TD
-    CA[Computer Architecture] --> C["✅ C"]
-    C --> CPP["✅ C++"]
-    C --> OS[OS Essentials]
-    OS --> SP[System Programming]
-    CPP --> DSA["🔄 Data Structures & Algorithms"]
-    CPP --> J["✅ Java"]
-    J --> NET[Networking & REST APIs]
-    J --> DB[SQL & JDBC]
-    NET --> SB["🔄 Spring Boot"]
-    DB --> SB
-    SB --> SD["⏳ System Design"]
+flowchart TB
+    subgraph L4["🌐 Layer 4: Data & Networking"]
+        direction LR
+        M12["Networking Concepts"] <--> M13["Database Programming (SQL)"]
+    end
+
+    subgraph L3["☕ Layer 3: Enterprise Application Layer"]
+        direction LR
+        M9["Industrial Programming"] --> M10["Core Java (Java 15)"] --> M11["Advanced Java"]
+    end
+
+    subgraph L2["⚙️ Layer 2: Systems & Native Execution"]
+        direction LR
+        M45["C & Advanced C"] --> M67["C++17 & Advanced C++"] --> M8["System Programming"]
+    end
+
+    subgraph L1["🖥️ Layer 1: Hardware & OS Foundation"]
+        direction LR
+        M1["Computer Architecture"] --> M2["Computer Fundamentals"] --> M3["OS Essentials"]
+    end
+
+    L1 ==>|"Kernel & System Interface"| L2
+    L2 ==>|"JVM & Native Calls"| L3
+    L3 ==>|"Sockets, APIs & JDBC"| L4
+
+    style L1 fill:#161b22,stroke:#58a6ff,stroke-width:2px,color:#c9d1d9
+    style L2 fill:#161b22,stroke:#3fb950,stroke-width:2px,color:#c9d1d9
+    style L3 fill:#161b22,stroke:#d29922,stroke-width:2px,color:#c9d1d9
+    style L4 fill:#161b22,stroke:#a371f7,stroke-width:2px,color:#c9d1d9
 ```
 
-✅ Done · 🔄 Learning · ⏳ Next
 
 ### 📊 GitHub Stats
 
